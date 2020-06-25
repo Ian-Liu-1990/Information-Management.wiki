@@ -25,7 +25,7 @@
    5. **智慧型佈署與更新**:透過HTTP下載與部署應用軟體，撰寫部署腳本不在需要逐台安裝。
 
 #### 資訊系統與應用
-* 系統 : 具有同一個目標，共同運作元件所聚集而成的裝置或組合。
+* 系統 : 具有**同一個目標**，**共同運作元件**所聚集而成的裝置或組合。
 
     一個完整的系統包含輸出，輸入，處理，回饋，控制。
 * 資訊科技 : 與電腦相關的科技，構成資訊系統的重要元件。
@@ -34,15 +34,15 @@
 * 作業層級
     1. 交易處理系統(Transaction Processing System, TPS)/資料處理系統(Data Processing System, DPS)
 * 管理層級
-    1. 決策支援系統(Decision Support System, DSS) 
-    2. 群體決策支援系統(Group Support System, GDSS)
-    3. 管理資訊系統(Management Information System, MIS)
-    4. 企業資源規劃(Enterprise Resume Planning. ERP)  
+    1. **決策支援系統(Decision Support System, DSS)** 
+    2. **群體決策支援系統(Group Support System, GDSS)**
+    3. **管理資訊系統(Management Information System, MIS)**
+    4. **企業資源規劃(Enterprise Resume Planning. ERP)**  
 * 策略層級(Strategic Level System)
-    1. 自建系統(End User Computing System )
-    2. 專家系統(ExpertSystem, ES)
-    3. 策略資訊系統(Strategic Information System)
-    4. 高階主管系統(Executive Information System)
+    1. **自建系統(End User Computing System )**
+    2. **專家系統(ExpertSystem, ES)**
+    3. **策略資訊系統(Strategic Information System)**
+    4. **高階主管系統(Executive Information System)**
 
 ##### 資訊系統生命週期
 1. 初期規劃
