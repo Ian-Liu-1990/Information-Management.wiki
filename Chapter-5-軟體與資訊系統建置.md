@@ -33,7 +33,7 @@
 #### 主要資訊系統(詳表格，不在贅述)
 * **作業層級 : 在作業階段處理各種業務活動**
     1. **交易處理系統(Transaction Processing System, TPS)/資料處理系統(Data Processing System, DPS)**
-* **管理層級 :  支援中低階主管監控，控制，決策和管理活動的資訊系統**
+* **管理層級 :  支援中低階主管執行監控，控制，決策和管理等活動的資訊系統**
     1. **決策支援系統(Decision Support System, DSS)** 
     2. **群體決策支援系統(Group Support System, GDSS)**
     3. **管理資訊系統(Management Information System, MIS)**
