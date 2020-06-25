@@ -31,14 +31,14 @@
 * **資訊科技** : 與電腦相關的科技，構成資訊系統的重要元件。
 
 #### 主要資訊系統(詳表格，不在贅述)
-* 作業層級
+* **作業層級 : 在作業階段處理各種業務活動**
     1. **交易處理系統(Transaction Processing System, TPS)/資料處理系統(Data Processing System, DPS)**
-* 管理層級
+* **管理層級 :  支援中低階主管監控，控制，決策和管理活動的資訊系統**
     1. **決策支援系統(Decision Support System, DSS)** 
     2. **群體決策支援系統(Group Support System, GDSS)**
     3. **管理資訊系統(Management Information System, MIS)**
     4. **企業資源規劃(Enterprise Resume Planning. ERP)**  
-* 策略層級(Strategic Level System)
+* **策略層級(Strategic Level System) : 支援高階主管進行長期規劃活動的資訊系統**
     1. **自建系統(End User Computing System )**
     2. **專家系統(ExpertSystem, ES)**
     3. **策略資訊系統(Strategic Information System)**
