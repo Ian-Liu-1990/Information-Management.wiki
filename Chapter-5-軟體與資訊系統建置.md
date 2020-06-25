@@ -32,7 +32,7 @@
 
 #### 主要資訊系統(詳表格，不在贅述)
 * 作業層級
-    1. 交易處理系統(Transaction Processing System, TPS)/資料處理系統(Data Processing System, DPS)
+    1. **交易處理系統(Transaction Processing System, TPS)/資料處理系統(Data Processing System, DPS)**
 * 管理層級
     1. **決策支援系統(Decision Support System, DSS)** 
     2. **群體決策支援系統(Group Support System, GDSS)**
