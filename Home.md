@@ -1,3 +1,3 @@
 Welcome to the Information-Management wiki!
 
-[Chapter 8 電子商務](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-8-%E9%9B%BB%E5%AD%90%E5%95%86%E5%8B%99:%E9%81%8B%E7%94%A8%22%E8%B3%87%E8%A8%8A%E8%88%87%E9%80%9A%E8%A8%8A%E7%A7%91%E6%8A%80%22%E6%94%AF%E6%8F%B4%E8%B2%B7%E8%B3%A3%E9%9B%99%E6%96%B9%E9%96%93%E7%9A%84%E8%B3%87%E8%A8%8A%E5%88%86%E4%BA%AB,%E4%BA%A4%E6%98%93%E5%9F%B7%E8%A1%8C%E5%92%8C%E9%97%9C%E4%BF%82%E7%B6%AD%E6%8C%81%E6%88%96%E4%BB%BB%E4%BD%95%E7%B6%93%E7%94%B1%E9%9B%BB%E5%AD%90%E5%8C%96%E5%BD%A2%E5%BC%8F%E7%9A%84%E4%BA%A4%E6%98%93%E6%B4%BB%E5%8B%95)
+[Chapter 8 電子商務](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-8-%E9%9B%BB%E5%AD%90%E5%95%86%E5%8B%99)
