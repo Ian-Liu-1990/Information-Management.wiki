@@ -1,8 +1,11 @@
 ## １. 不同資訊系統開發法
-
+1. 資訊系統部門主導
+2. 使用者主導
+3. 組織外部主導
 
 ------------------
-## ２. [SDLC-[詳-系統分析與設計]](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-0-%E8%BB%9F%E9%AB%94%E9%96%8B%E7%99%BC%E9%80%B1%E6%9C%9F%E8%88%87%E7%B3%BB%E7%B5%B1%E5%88%86%E6%9E%90%E8%88%87%E8%A8%AD%E8%A8%88%E7%9A%84%E9%97%9C%E4%BF%82)
+## ２. [系統開發模式- [詳-系統分析]](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F)
+* [**SDLC**-[詳-系統分析與設計]](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-0-%E8%BB%9F%E9%AB%94%E9%96%8B%E7%99%BC%E9%80%B1%E6%9C%9F%E8%88%87%E7%B3%BB%E7%B5%B1%E5%88%86%E6%9E%90%E8%88%87%E8%A8%AD%E8%A8%88%E7%9A%84%E9%97%9C%E4%BF%82)
 
 ### SDLC實作階段-系統導入
 1.
