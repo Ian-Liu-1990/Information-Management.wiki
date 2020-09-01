@@ -154,10 +154,7 @@
 
 * 建構: SSL建構**在傳輸層與應用層兩個協定之間**，應用了公鑰及私鑰的概念
 
-* 具備安全
-    1. 身分驗證
-    2. 資料隱密
-    3. 資料完整
+* SSL [驗證等級分為DV、OV、EV三種等級憑證 - 詳](https://www.hitrustpay.com.tw/page_ssl.html?gclid=Cj0KCQjwv7L6BRDxARIsAGj-34phODKohg1zoHpxvDDo2QMXdG4fWHrpdbplRU-ZCc-v-2yTPtFqUnEaAhSJEALw_wcB)
 
 * 運作流程: 
 1. Client端透過瀏覽器向Server端送出請求，請求連線
@@ -169,7 +166,7 @@
 7. Client端用自己的私鑰解密對稱加密的金鑰，Client端與Server端[開始以此對稱加密交談!!!]()
 
 * 使用數位憑證進行網站身分識別 防止 中間人攻擊
-* 使用SSL3.0的128 bits傳輸加密
+* 使用[SSL3.0的128 bits傳輸加密]()
 * 瀏覽器與商家伺服器都必須支援SSL
 * 消費者使用中不需要任何認證程序
 * 無法保障資料在傳輸過程中不會被截取解密[會被截取，但是否能解密是另一回事]
