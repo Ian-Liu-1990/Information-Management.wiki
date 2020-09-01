@@ -121,28 +121,3 @@
 
 7. [**攻擊無線網路 - 詳 - 無線網路**](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E7%84%A1%E7%B7%9A%E7%B6%B2%E8%B7%AF#%E7%84%A1%E7%B7%9A%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8)
 
----------------------------------
-### ２. 縱深防禦 - 系統安全防範機制
-### [防火牆](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E9%98%B2%E7%81%AB%E7%89%86)
-* 定義: 電腦軟體和硬體的結合負責安全的防護，組織內部網路與廣大的網際網路隔離
-* 手段: 透過設定防火牆**過濾規則**使封包通過並攔阻下其他封包
-
-### [VPN](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E8%99%9B%E6%93%AC%E7%A7%81%E4%BA%BA%E7%B6%B2%E8%B7%AF)
-* 定義: 虛擬私人網路使用加密穿隧協定，通過阻止截聽與嗅探來提供機密性，還允許傳送者身分驗證，以阻止身分偽造，同時通過防止資訊被修改提供訊息完整性。 
-* 未加密隧道GRE協定 : 不「安全」或「可信」的在虛擬對等鏈路中封裝多種網路層協定的隧道協定
-* 加密隧道: L2TP（不帶IPsec時）和PPTP（不使用微軟對等加密（MPPE）時），IPsec，SSL VPN，WireGuard
-
-### Authentication認證
-
-### Data Encryption資料加密
-
-### Instrusion Detection System, IDS
-
-### Intrusion Prevention System，縮寫為IPS），又稱為入侵偵測與預防系統（intrusion detection and prevention systems，縮寫為IDPS）
-* 定義: 是計算機網路安全設施，是對防病毒軟體（Antivirus Softwares）和防火牆的補充。入侵預防系統是一部能夠監視網路或網路裝置的網路資料傳輸行為的計算機網路安全裝置，能夠即時的中斷、調整或隔離一些不正常或是具有傷害性的網路資料傳輸行為。
-
-### Anti-Virus防毒軟體
-* 使用於偵測、移除電腦病毒、電腦蠕蟲、和特洛伊木馬程式。常含**有即時程式監控辨識、惡意程式掃描和清除和自動更新病毒資料庫等功能**，有的防毒軟體附加損害恢復等功能，是電腦防禦系統（包含防毒軟體，防火牆，特洛伊木馬程式和其他惡意軟體的防護及刪除程式，入侵防禦系統等）的重要組成之一。
-
-
- 
