@@ -120,7 +120,7 @@
 
 #### [Ｃ. 公開金鑰基礎建設(Public Key InfrastructurPKI，PKI)]()
 * **４個主要組成**
-1. [**認證機構(Certificate Authority,CA 又稱公開金鑰基礎建設(Public Key Infrastructure, PKI))]()
+1. [**認證機構(Certificate Authority,CA)又稱公開金鑰基礎建設**(Public Key Infrastructure, PKI))]()
 * **目的** : 廠商或消費者經第三方具公信力的審核者審核，建立具有隱密性，完整性，可辨識性，不可否認性，存取控制及可用性的資通信安全環境與機制
 ，提供**公鑰的認證及憑證產生**，簽發，廢止與管理
 
