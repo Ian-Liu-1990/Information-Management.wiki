@@ -118,12 +118,21 @@
     3. 加密資料與數位信封一同寄給收件人
     4. 收件人以自己非對稱式私鑰解密，再用解密後的對稱式金鑰解密文件
 
-#### [Ｃ. 認證機構(Certificate Authority,CA 又稱公開金鑰基礎建設(Public Key Infrastructure, PKI))]()
+#### [Ｃ. 公開金鑰基礎建設(Public Key InfrastructurPKI，PKI)]()
+* **４個主要組成**
+1. [**認證機構(Certificate Authority,CA 又稱公開金鑰基礎建設(Public Key Infrastructure, PKI))]()
 * **目的** : 廠商或消費者經第三方具公信力的審核者審核，建立具有隱密性，完整性，可辨識性，不可否認性，存取控制及可用性的資通信安全環境與機制
 ，提供**公鑰的認證及憑證產生**，簽發，廢止與管理
 
-#### [Ｄ. 數位憑證]()
-* 定義: 由CA將申請者的身分資料及申請者一組密鑰的公鑰資訊利用CA的私鑰加密就是完整數位憑證(Digital Certificate) 
+2. [**數位憑證，大都使用 X.509格式**]()
+* 定義: 由CA將申請者的身分資料及申請者一組密鑰的公鑰資訊利用CA的私鑰加密就是完整數位憑證(Digital Certificate)
+* **X.509格式** : [點擊URL旁的鑰使觀察]()
+
+3. [**註冊管理中心**]()
+* 定義: [**數位憑證的註冊審批組織**，CA的憑證發放與管理的延伸]()
+
+4. [**RSA公開金鑰加密法**]()
+
 
 -------------------------
 ### [**３. 電子商務數位安全傳送機制**]()  
@@ -174,12 +183,13 @@
 ### [**４. 網路安全溝通技術**]()
 
 #### [Ａ. 電子郵件S/MIME]()
+* **定義** : S/MIME標準中，用戶必須從受信任的證書頒發機構申請X.509v3數字證書，由CA驗證用戶真實身份並簽署公鑰，確保用戶公鑰可信，收件人通過證書公鑰驗證發件人身份真實性。[**提供數字簽名和郵件加密功能**]()，[**郵件加密-達到機密性**]()，[**數字簽名**用於驗證發件人身份，身分認證性，並保護電子郵件**完整性**]()
 
-#### [Ｂ. SSH]()
+#### [Ｂ. SSH - 詳-應用層](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E6%87%89%E7%94%A8%E5%B1%A4#secure-shellssh)
 
-#### [Ｃ. HTTPS]()
+#### [Ｃ. HTTPS - 詳-應用層](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E6%87%89%E7%94%A8%E5%B1%A4#secure-sockets-layer)
 
-#### [Ｄ. IPsec與VPN]()
+#### [Ｄ. IPsec與VPN - 詳-VPN](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E8%99%9B%E6%93%AC%E7%A7%81%E4%BA%BA%E7%B6%B2%E8%B7%AF#virtual-private-network-vpn-%E6%8A%80%E8%A1%93)
 
 
 
