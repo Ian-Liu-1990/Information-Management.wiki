@@ -12,7 +12,7 @@
 * **目的** : 期望能[達到**嚇阻（Deter）、偵測（Detect）、延遲（Delay）、禁制（Deny）四項**，使入侵者會考量風險或代價太大而打消入侵行為]()
 
 ### [防火牆 - 詳](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E9%98%B2%E7%81%AB%E7%89%86)
-* **定義** : [以**防火牆**為基礎建立內外部網路之間的**緩衝區（Demilitarized Zone，簡稱DMZ）**，防止入侵者直接存取儲存內部資料的伺服器。負責內部網路與廣大的網際網路隔離]()
+* **狹義定義** : [以**防火牆**為基礎建立內外部網路之間的**緩衝區（Demilitarized Zone，簡稱DMZ）**，防止入侵者直接存取儲存內部資料的伺服器。負責內部網路與廣大的網際網路隔離]()
 
 
 ### [VPN](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E8%99%9B%E6%93%AC%E7%A7%81%E4%BA%BA%E7%B6%B2%E8%B7%AF)
