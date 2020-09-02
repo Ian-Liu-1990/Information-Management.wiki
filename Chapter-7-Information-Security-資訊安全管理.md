@@ -6,14 +6,15 @@
 3. **所以**建立並遵循一套資訊安全稽核標準來確保資料存取控制之安全
 
 ---------------------------------
-### ２. 系統安全防範機制 - 多層次縱深防禦（Diversity and Defense-in-Depth）
+## [系統安全防範機制 - 多層次縱深防禦（Diversity and Defense-in-Depth）]()
 * **定義** : [利用多層次的防禦技術來**阻絕不同類型的攻擊**，<u>即使其中一層無法順利攔阻，仍有其它輔助或備援方式接手攔阻，攻擊者必須逐一突破各項保護措施</u>，才能成功入侵。]()
 
 * **目的** : 期望能[達到**嚇阻（Deter）、偵測（Detect）、延遲（Delay）、禁制（Deny）四項**，使入侵者會考量風險或代價太大而打消入侵行為]()
-
-### [防火牆 - 詳](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E9%98%B2%E7%81%AB%E7%89%86)
+---------------------------------
+### １. [防火牆(FireWall) - 詳](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E9%98%B2%E7%81%AB%E7%89%86)
 * **狹義定義** : [以**防火牆**為基礎建立內外部網路之間的**緩衝區（Demilitarized Zone，簡稱DMZ）**，防止入侵者直接存取儲存內部資料的伺服器。負責內部網路與廣大的網際網路隔離]()
 
+### ２. [入侵偵測與防禦系統（Intrusion Detection/ Prevention System，簡稱IDS或IPS）]()
 
 ### [VPN](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E8%99%9B%E6%93%AC%E7%A7%81%E4%BA%BA%E7%B6%B2%E8%B7%AF)
 * 定義: 虛擬私人網路使用加密穿隧協定，通過阻止截聽與嗅探來提供機密性，還允許傳送者身分驗證，以阻止身分偽造，同時通過防止資訊被修改提供訊息完整性。 
