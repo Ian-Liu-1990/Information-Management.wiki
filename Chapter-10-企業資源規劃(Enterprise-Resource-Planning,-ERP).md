@@ -2,7 +2,7 @@
 * 定義 : 將[多種**企業資源與管理功能(包括物料、生產、庫存、人力資源、品管、財會與行政管理)整合在一起**的資訊系統]()，藉由[即時**整合與掌握企業分散於各地的資源**，以便企業對外整合上下游資訊流，對內部產品定價、生產排程、財務以及人力、物料與機台設備等管理規劃工作]()
 
 * **目的** : 解決考題1. 2.的問題
-### Ｉ. [ERP為一整合系統，分別**以作業，管理與策略層面**，述說在ERP為企業帶來的效益](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-5-%E8%BB%9F%E9%AB%94%E8%88%87%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E5%BB%BA%E7%BD%AE#%E4%B8%BB%E8%A6%81%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E8%A9%B3%E8%A1%A8%E6%A0%BC%E4%B8%8D%E5%9C%A8%E8%B4%85%E8%BF%B0)
+### Ｉ. [ERP為一整合系統，分別**以作業，管理與策略層面**，述說在ERP為企業帶來的效益](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-5-%E6%87%89%E7%94%A8%E7%B3%BB%E7%B5%B1%E8%A7%80%E9%BB%9E-%5B%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E4%BB%A5%E6%94%AF%E6%8F%B4%E5%B1%A4%E7%B4%9A%E5%88%86%E9%A1%9E%E6%88%96%E4%BB%A5%E6%94%AF%E6%8F%B4%E7%B5%90%E6%A7%8B%E4%BE%86%E5%88%86%E9%A1%9E%5D#%E4%BB%A5%E6%94%AF%E6%8F%B4%E5%B1%A4%E7%B4%9A%E5%88%86%E9%A1%9E)
 
 ### ＩＩ. Poter價值鏈(Value chain) 與 ERP模組的關係
 * **Porter圖定義** : 企業要發展獨特的競爭優勢而此一連串的增值流程
