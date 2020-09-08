@@ -19,7 +19,7 @@
 * **目的** : 期望能[達到**嚇阻（Deter）、偵測（Detect）、延遲（Delay）、禁制（Deny）四項**，使入侵者會考量風險或代價太大而打消入侵行為]()
 ---------------------------------
 ### １. [防火牆(FireWall) - 詳](https://github.com/Ian-Liu-1990/NetWorking-Conception/wiki/%E9%98%B2%E7%81%AB%E7%89%86)
-* **狹義定義** : [以**防火牆**為基礎建立內外部網路之間的**緩衝區（Demilitarized Zone，簡稱DMZ）**，防止入侵者直接存取伺服器的內部資料。負責內部網路與廣大的網際網路隔離]()
+* **狹義定義** : [以**防火牆**為基礎建立內外部網路之間的**緩衝區（Demilitarized Zone，簡稱DMZ）**，防止入侵者直接存取伺服器的內部資料。負責隔離內部網路與網際網路]()
 
 ### ２. [入侵偵測與防禦系統（Intrusion Detection/ Prevention System，簡稱IDS或IPS）]()
 1. [**IDS**]() :
