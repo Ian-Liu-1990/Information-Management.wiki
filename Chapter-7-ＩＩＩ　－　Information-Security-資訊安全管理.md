@@ -9,7 +9,7 @@
 
 ### [資訊安全目標 - 策略面]() :
 
-### [資訊安全目標 - 回覆面]() : [備援檔案(DAS，NAS，SAN)，備援系統]()
+### [資訊安全目標 - 回覆面]() : [備援檔案(DAS，NAS，SAN)，備援系統](https://github.com/Ian-Liu-1990/Computer-Arch-OS/wiki/%E4%BD%9C%E6%A5%AD%E7%B3%BB%E7%B5%B1-%EF%BC%96.-%E6%AA%94%E6%A1%88%E7%B3%BB%E7%B5%B1%E7%AE%A1%E7%90%86%E5%92%8CLinux%E6%8C%87%E4%BB%A4#%EF%BC%A9%EF%BC%A9%EF%BC%A9-%E5%82%99%E6%8F%B4%E7%B3%BB%E7%B5%B1)
 
 ### [資訊安全目標 - 資產管理面]() :
 ---------------------------------
